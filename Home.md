@@ -1,1 +1,1 @@
-Spritey wiki! 2
+Spritey wiki!
