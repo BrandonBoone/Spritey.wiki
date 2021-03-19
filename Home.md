@@ -1,1 +1,1 @@
-Welcome to the Spritey wiki!
+Spritey wiki!
